@@ -1,1291 +1,292 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OneSPIN | Atomic scale coherent manipulation of the electron spin in semiconductors</title>
+  <meta name="description" content="OneSPIN is an ERC Starting Grant project at École polytechnique (PMC lab) to coherently probe single electronic spins in 2D semiconductors with scanning tunneling luminescence.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link id="site-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&amp;display=swap">
+  <link rel="stylesheet" href="assets/site/site.css">
+  <style id="site-theme">:root{--ink:#0F2530;--accent:#0B7285;--gold:#A97A2A;--mist:#EDF3F4;--paper:#FFFFFF;--font-head:"Archivo";--font-body:"Source Serif 4";--size:18px}</style>
+</head>
+<body>
 
-    <title>Fabian Cadiz - OneSPIN project</title>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="logos" href="#top" data-free="" style="width: 44.4%; max-width: 55%;" data-w="">
+        <img src="assets/img/logoX3.png" alt="École polytechnique, Institut Polytechnique de Paris" style="width: 40%; max-width: 100%; height: auto;">
+        <img src="assets/img/gallery/img-61.png" alt="European Research Council" style="width: 40%; max-width: 100%; height: auto; position: relative; z-index: 2; left: -13.5%; top: 0px;" data-free="">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="nav" style="font-size: 1.15em; margin-left: 0px; margin-right: auto;" data-w=""><a href="#about">About</a><a href="#news">News</a><a href="#team">Team</a><a href="#equipment">Equipment</a><a href="#publications">Publications</a><a href="#contact">Contact</a></nav>
+    </div>
+  </header>
 
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css" >
-    <!-- Fonts -->
-    <link rel="stylesheet" type="text/css" href="assets/fonts/font-awesome.min.css">
-    <!-- Icon -->
-    <link rel="stylesheet" type="text/css" href="assets/fonts/simple-line-icons.css">
-    <!-- Slicknav -->
-    <link rel="stylesheet" type="text/css" href="assets/css/slicknav.css">
-    <!-- Nivo Lightbox -->
-    <link rel="stylesheet" type="text/css" href="assets/css/nivo-lightbox.css" >
-    <!-- Animate -->
-    <link rel="stylesheet" type="text/css" href="assets/css/animate.css">
-    <!-- Main Style -->
-    <link rel="stylesheet" type="text/css" href="assets/css/main.css">
-    <!-- Responsive Style -->
-    <link rel="stylesheet" type="text/css" href="assets/css/responsive.css">
-
-  </head>
-  <body>
-
-    <!-- Header Area wrapper Starts -->
-    <header id="header-wrap">
-      <!-- Navbar Start -->
-      <nav class="navbar navbar-expand-lg fixed-top scrolling-navbar indigo">
-        <div class="container">
-          <!-- Brand and toggle get grouped for better mobile display -->
-          <div class="navbar-header">
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-navbar" aria-controls="main-navbar" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon"></span>
-              <span class="icon-menu"></span>
-              <span class="icon-menu"></span>
-              <span class="icon-menu"></span>
-            </button>
-           <img src="assets/img/logoX3.png" alt="" style="width:50%"><img src="assets/img/ERC2.png" alt="" style="width:50%">
-          </div>
-          <div class="collapse navbar-collapse" id="main-navbar">
-            <ul class="onepage-nev navbar-nav mr-auto w-100 justify-content-end clearfix">
-              <li class="nav-item active">
-                <a class="nav-link" href="#hero-area">
-                  Home
-                </a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#about">
-                  About
-                 </a>
-              </li>
-
-             <li class="nav-item">
-                <a class="nav-link" href="#news">
-                  News
-                </a>
-              </li>
-
-
-              <li class="nav-item">
-                <a class="nav-link" href="#team">
-                  Team
-                </a>
-              </li>
-            
-
-              <li class="nav-item">
-                <a class="nav-link" href="#equipment">
-                  Equipment
-                </a>
-              </li>
-              <li class="nav-item">
-  <a class="nav-link" href="#contact-publications">
-    Publications
-  </a>
-</li>
-<li class="nav-item">
-  <a class="nav-link" href="#contact-publications">
-    Contact
-  </a>
-</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Mobile Menu Start -->
-        <ul class="onepage-nev mobile-menu">
-          <li>
-            <a href="#home">Home</a>
-          </li>
-          <li>
-            <a href="#about">About</a>
-          </li>
-  	<li>
-            <a href="#news">News</a>
-          </li>
-          <li>
-            <a href="#team">Team</a>
-          </li>
-          <li>
-            <a href="#research">Equipment</a>
-          </li>
-	<li>
-            <a href="#contact-publications">Publications</a>
-          </li>
-          <li>
-            <a href="#contact-publications">Contact</a>
-          </li>
-        </ul>
-        <!-- Mobile Menu End -->
-      </nav>
-      <!-- Navbar End -->
-
-      <!-- Hero Area Start -->
-     <div id="hero-area" class="hero-area-bg">
-  <div class="hero-bg hero-bg-1"></div>
-  <div class="hero-bg hero-bg-2"></div>
-  <div class="overlay"></div>
-  <div class="container">
-          <div class="row">
-            <div class="col-md-12 col-sm-12 text-center">
-              <div class="contents">
-          
-                <h2 class="head-title  wow fadeInUp" data-wow-delay="0.4s">OneSPIN </h2>
- <p class="script-font wow fadeInUp" data-wow-delay="0.6s"><b>Atomic scale coherent manipulation of the electron spin in semiconductors</b> </p>
-                <p class="script-font wow fadeInUp" data-wow-delay="0.6s">PI: Fabian Cadiz, Professor, Ecole polytechnique</p>
-                <ul class="social-icon wow fadeInUp" data-wow-delay="0.8s">
-                  <li>
-                    <a href="https://orcid.org/0000-0002-4773-8147" target="_blank"><img src="assets/img/orcid2.png"></i></a>
-                  </li>
-                 
-                
-                  <li>
-                    <a class="linkedin" href="https://www.linkedin.com/in/fabi%C3%A1n-c%C3%A1diz-138a474b/" target="_blank"><i class="icon-social-linkedin"></i></a>
-                  </li>
-                  <li>
-                    <a class="google" href="https://scholar.google.com/citations?hl=en&user=MofWWDMAAAAJ" target="_blank"><i class="icon-social-google"></i></a>
-                  </li>
-                </ul>
-                <div class="header-button wow fadeInUp" data-wow-delay="1s">
-                  <a href="https://pmc.polytechnique.fr/" target="_blank" class="btn btn-common">PMC Lab</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+  <section class="hero" id="top">
+    <div class="hero-slides">
+      <img src="assets/img/web/img-54.jpg" alt="The STM head inside the cryostat">
+      <img src="assets/img/web/img-38.jpg" alt="Scanning tunneling luminescence microscope">
+      <img src="assets/img/web/img-41.jpg" alt="Mounting the microscope in the cryostat">
+      <img src="assets/img/web/img-39.jpg" alt="Scanning tunneling luminescence microscope">
+    </div>
+    <div class="hero-shade"></div>
+    <div class="wrap hero-in is-centered">
+      <div class="hero-title">
+        <svg class="spin-mark" viewBox="0 0 100 120" aria-hidden="true" focusable="false"><defs><marker id="spin-head" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fff"></path></marker></defs><line x1="50" y1="116" x2="50" y2="4" stroke="rgba(255,255,255,.5)" stroke-width="2" stroke-dasharray="4 4"></line><ellipse cx="50" cy="30" rx="33" ry="8" fill="none" stroke="var(--gold)" stroke-width="3"></ellipse><circle cx="50" cy="92" r="5" fill="#fff"></circle><line x1="50" y1="92" x2="83" y2="30" stroke="#fff" stroke-width="5" stroke-linecap="round" marker-end="url(#spin-head)"><animate attributeName="x2" dur="4.5s" repeatCount="indefinite" values="83.0;82.5;81.0;78.6;75.3;71.2;66.5;61.3;55.7;50.0;44.3;38.7;33.5;28.8;24.7;21.4;19.0;17.5;17.0;17.5;19.0;21.4;24.7;28.8;33.5;38.7;44.3;50.0;55.7;61.3;66.5;71.2;75.3;78.6;81.0;82.5;83.0"></animate><animate attributeName="y2" dur="4.5s" repeatCount="indefinite" values="30.0;31.4;32.7;34.0;35.1;36.1;36.9;37.5;37.9;38.0;37.9;37.5;36.9;36.1;35.1;34.0;32.7;31.4;30.0;28.6;27.3;26.0;24.9;23.9;23.1;22.5;22.1;22.0;22.1;22.5;23.1;23.9;24.9;26.0;27.3;28.6;30.0"></animate></line></svg>
+        <h1><span style="font-size: 0.9em;">OneSPIN</span></h1>
       </div>
-      <!-- Hero Area End -->
-
-    </header>
-    <!-- Header Area wrapper End -->
-
-    <!-- About Section Start -->
-    <section id="about" class="section-padding">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12">
-            <div class="img-thumb wow fadeInLeft" data-wow-delay="0.3s">
-              <img class="img-fluid" src="assets/img/onespin.png" alt="">
-            </div>
-          </div> 
-          <div class="col-lg-8 col-md-6 col-sm-12 col-xs-12">
-            <div class="profile-wrapper wow fadeInRight" data-wow-delay="0.3s">
-              <h3>Welcome!</h3>
- <p align="justify"> OneSPIN is a project funded by the European research council (ERC Starting Grant 2022). It lies at the junction of two active fields which are the engineering of optically-active point defects and the development of new local probe techniques. In this project we propose to coherently probe single electronic spins localized at point-centres in 2D semiconductors and to engineer their atomic environment.
-To achieve this ambitious goal, we will develop a novel approach based on a unique scanning tunneling microscopy technique which allows for the engineering, excitation and optical detection of single spin resonance. This approach provides a solution to the current lack of tools capable of simultaneously recording the atomic and electronic structure of defects, their optoelectronic response, and the coherence properties of their spins.
-The start date is January 1st, 2024 for a total duration of 5 years.</p>
-
-          
-              <div class="about-profile">
-                <ul class="admin-profile">
-                
-                  <li><p style="text-align:justify"> <b>About the Principal Investigator :</b> Fabian Cadiz is Professor at the physics department of Ecole Polytechnique (IP Paris). He carried out his Ph.D. at the 
-Laboratory of Condensed Matter Physics (Ecole Polytechnique/CNRS), and was awarded the École Polytechnique Thesis Award (2016). He then conducted a two year post-doc at Xavier Marie's group at LPCNO (Paul Sabatier University/INSA/CNRS). 
-Since 2017, he has been building up a new research activity at IP Paris that explores the physics of novel 2D materials at the <a href="https://pmc.polytechnique.fr/spip.php?article549&lang=en" target="_blank"> Optoelectronics of low-dimensional semiconductors (OptoS) group </a> . To develop this new activity, Fabian Cadiz was awarded a Young Researcher Grant 
-from the French National Research Agency for the <a href="https://anr.fr/Project-ANR-18-CE24-0011" target="_blank" > SpinCAT project (ANR Young researcher Grant, 2018-2023). </a> His work has led to major contributions in the fields of spin physics in semiconductors, with the publication of articles in scientific journals
-such as Physical Review Letters, Nature communications, Nano Letters, and 2D materials. For a full list
-of publications,<a href="https://scholar.google.fr/citations?hl=fr&user=MofWWDMAAAAJ&view_op=list_works&sortby=pubdate" target="_blank"> click here. </p>  </li>
-<br>
-                 <div itemscope itemtype="https://schema.org/Person"><a itemprop="sameAs" content="https://orcid.org/0000-0002-4773-8147" href="https://orcid.org/0000-0002-4773-8147" target="orcid.widget" rel="me noopener noreferrer" style="vertical-align:top;"><img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" style="width:1em;margin-right:.5em;" alt="ORCID iD icon">https://orcid.org/0000-0002-4773-8147</a></div>
-
-                 
-                </ul>
-              </div>
-              <a href="https://pmc.polytechnique.fr/spip.php?article764" class="btn btn-common" target="_blank"><i class="icon-paper-clip"></i> More info </a>
-             <a href="mailto:fabian.cadiz@polytechnique.edu" class="btn btn-danger"><i class="icon-speech"></i> Contact </a>
-            </div>
-          </div>   
-        </div>
-      </div>
-    </section>
-    <!-- About Section End -->
-
-
-
-  <!-- News Section Start -->
-    <div id="news" class="section-padding">
-      <div class="container">
-        <div class="row">
-
-          <div class="col-lg-12 col-md-12 col-sm-12">
-            <div class="experience wow fadeInRight" data-wow-delay="0.6s">
-              <ul class="timeline">
-                <li>
-                  <i class="icon-event"></i>
-                  <h2 class="timelin-title">News</h2>
-                </li>
-
-  <li class="year-sep"><strong>2026</strong></li>
-
-
-
-
-<li><div class="content-text">    
-  <span>09/10/2026 The STM head, now with his beautiful helmet, is being tested inside the cryostat,  <a class="linkedin" href="assets/img/gallery/img-55.jpeg" target="_blank"> see here. </a> </span>     
-     
-                 </div>
-           </li>
-
-
-<li><div class="content-text">    
-  <span>08/10/2026 Fabian gave a talk at the thematic day on Optics and photonics of the Saclay Plateau community of the "Institut Intégratif des Matériaux" (2IM).
-     
-                 </div>
-           </li>
-
-
-<li><div class="content-text">    
-  <span>01/10/2026 Welcome to Bara Niang, who starts his Ph.D. adventure today!
-     
-                 </div>
-           </li>
-
-
-<li><div class="content-text">    
-  <span>30/09/2026  <a class="linkedin" href="assets/img/gallery/img-56.jpeg" target="_blank"> Leonard </a> gave a talk at the 2D+ Workshop in Lyon. </span>     
-     
-                 </div>
-           </li>
-
-
-<li><div class="content-text">    
-  <span>20/09/2026 Welcome to Giulia Giovanelli, visiting Ph.D. student from University of Modena. </span>     
-     
-                 </div>
-           </li>
-
-<li><div class="content-text">    
-  <span>01/09/2026 Farewell to Antoine. </span>     
-     
-                 </div>
-           </li>
-
-				  
-<li><div class="content-text">    
-  <span>26/06/2026 Congralutations to Antoine, who got recruted as an assistant professor at Sorbonne Université!
-     
-                 </div>
-           </li>
-
-<li><div class="content-text">    
-  <span>07/06/2026 Congralutations to Bara for his Ph.D. scolarship funded by Quantum Saclay! He will join our team for a three year adventure. 
-     
-                 </div>
-           </li>
-				  
-
-
-<li><div class="content-text">    
-  <span>17/04/2026 We had the honor to represent the quantum research activities of École polytechnique during the visit of the <a class="linkedin" href="https://www.polytechnique.edu/actualites/la-ministre-des-armees-lx-sur-le-quantique" target="_blank"> French Minister of the Armed Forces. </a>
-     
-                 </div>
-           </li>
-
-
-
-<li><div class="content-text">    
-  <span>14/04/2026 Our article on High-temperature activation of quantum emitters in WS2 has been published in the journal <a class="linkedin" href="https://doi.org/10.1088/2053-1583/ae571d" target="_blank"> 2D Materials. </a>
-     
-                 </div>
-           </li>
-
-
-
-
-
-<li><div class="content-text">    
-  <span>07/04/2026 Welcome to Ralph Cathcart and Bara Niang, who joined the team for their Master internship.
-     
-                 </div>
-           </li>
-
-
-
-<li><div class="content-text">    
-  <span>12/03/2026 Fabian gave a talk at the <a class="linkedin" href="https://quantumday2026.sciencesconf.org" target="_blank"> Quantum-Saclay day. </a>
-     
-                 </div>
-           </li>
-
-
-
-
-<li><div class="content-text">    
-  <span>22/01/2026 Just received an electrically tunable lens from optotune! <br><br> <img src="assets/img/gallery/tunable_lens.gif"
-           alt="Tunable lens test"
-           style="max-width: 20%; height: auto;"> <br> <br> It will be used to correct for the chromatic aberration of our objective. </span>     
-     
-                 </div>
-           </li>
-
-
-
-<li><div class="content-text">    
-  <span>13/01/2026 We are testing the STM head for the first time at cryogenic temperatures.  <a class="linkedin" href="assets/img/gallery/img-52.JPG" target="_blank"> See how it looks! </a>. All the electrical connections are working, thanks to Didier for the cabling! </span>     
-     
-                 </div>
-           </li>
-
-
-
-<li><div class="content-text">    
-  <span>12/01/2026 Welcome to <a class="linkedin" href="assets/img/gallery/img-53.JPG" target="_blank"> Irene! </a> She have just joined the team for her Bachelor thesis. </span>     
-     
-                 </div>
-           </li>
-
-
-  <li class="year-sep"><strong>2025</strong></li>
-
-
-
-<li><div class="content-text">    
-  <span>22/12/2025 Testing our new home-build <a class="linkedin" href="assets/img/gallery/img-51.jpg" target="_blank"> sample holder </a> that includes a coplanar waveguide for ODMR experiments. The test on NV centers in diamond were successful! </span>     
-     
-                 </div>
-           </li>
-
-
-
-
-<li><div class="content-text">    
-  <span>19/12/2025 Congratulations to Gyeongjun for his first PhD's article! Check the <a class="linkedin" href="https://arxiv.org/abs/2512.16579" target="_blank"> preprint </a> on arXiv. </span>     
-     
-                 </div>
-           </li>
-
-
-
-
-<li><div class="content-text">    
-  <span>10/12/2025 Testing our <a class="linkedin" href="assets/img/gallery/img-50.jpg" target="_blank"> pulse and delay generator </a> from Quantum Composer. </span>     
-     
-                 </div>
-           </li>
-
-
-
-<li><div class="content-text">    
-  <span>26/11/2025  <a class="linkedin" href="assets/img/gallery/img-47.png" target="_blank"> Michele </a> gave a talk at the HOWDI Workshop and  <a class="linkedin" href="assets/img/gallery/img-48.png" target="_blank"> Alexis </a> presented in the poster session. Later, a <a class="linkedin" href="assets/img/gallery/img-49.png" target="_blank"> clash </a> happened between the PhD and the postdocs. </span>     
-     
-                 </div>
-           </li>
-
-
-
-<li><div class="content-text">    
-  <span>25/11/2025  <a class="linkedin" href="assets/img/gallery/img-45.png" target="_blank"> Antoine </a> and <a class="linkedin" href="assets/img/gallery/img-46.png" target="_blank"> Gyeongjun </a> presented at the HOWDI workshop at Sete. </span>     
-     
-                 </div>
-           </li>
-
-
-
-
-<li><div class="content-text">    
-  <span>20/11/2025 Fabian's book on  <a class="linkedin" href=https://link.springer.com/book/10.1007/978-3-031-86785-9
-" target="_blank"> Electrodynamics </a> is published today by Springer nature. </span>     
-     
-                 </div>
-           </li>
-
-<li><div class="content-text">    
-  <span>17/11/2025 OneSPIN is highlited in the news of Ecole polytechnique! Click  <a class="linkedin" href="https://www.polytechnique.edu/en/news/single-quantum-systems-semiconductors" target="_blank"> here </a> to read the article. </span>     
-     
-                 </div>
-           </li>
-
-
-
-<li><div class="content-text">    
-  <span>17/11/2025 A few more details to fix and our <a class="linkedin" href="assets/img/gallery/img-44.jpg" target="_blank"> STM/AFM </a> will go into an ultra-high-vacuum chamber! </span>     
-     
-                 </div>
-           </li>
-
-
-
-
-<li><div class="content-text">    
-  <span>01/10/2025 Welcome to Michele Perlangeli! He has joined OneSPIN as a post-doctoral researcher. </span>     
-     
-                 </div>
-           </li>
-
-
-
-<li><div class="content-text">    
-  <span>05/06/2025 We have installed the vector magnet  <a class="linkedin" href="assets/img/gallery/img-43.jpg" target="_blank"> inside the cryostat. </a> </span>     
-     
-                 </div>
-           </li>
-
-
-<li><div class="content-text">    
-  <span>26/05/2025 Onespinners are working hard <a class="linkedin" href="assets/img/gallery/img-36.jpg" target="_blank"> (see here). </a> The STM microscope is being mounted on <a class="linkedin" href="assets/img/gallery/img-37.jpg" target="_blank"> its cryostat-compatible holder. </a> </span>     
-     
-                 </div>
-           </li>
-
-
-
-
-<li><div class="content-text">    
-  <span>05/02/2025 We received our <a class="linkedin" href="assets/img/gallery/img-34.JPG" target="_blank"> vector magnet. </a> See how beautiful it is <a class="linkedin" href="assets/img/gallery/img-35.JPG" target="_blank"> here. </a> </span>     
-     
-                 </div>
-           </li>
-
-
-
-
-<li><div class="content-text">    
-  <span>03/02/2025 Welcome to Antoine Borel! He has joined OneSPIN as a post-doctoral researcher. </span>     
-     
-                 </div>
-           </li>
-
-
-
-  <li class="year-sep"><strong>2024</strong></li>
-
-<li><div class="content-text">    
-  <span>20/12/2024 We have recorded our first <a class="linkedin" href="assets/img/gallery/img-33.png" target="_blank"> Larmor precession. </a> Here an ensemble of electron spins precess under the influence of an external magnetic field. </span>     
-     
-                 </div>
-           </li>
-
-
-<li><div class="content-text">    
-  <span>17/12/2024 Today the installation of the <a class="linkedin" href="assets/img/gallery/img-32.JPG" target="_blank"> 3T superconducting magnet </a>  has been made. It will provide a static magnetic field for spin resonance experiments. </span>     
-     
-                 </div>
-           </li>
-
-
-
-<li><div class="content-text">    
-  <span>01/10/2024 Welcome to Alexis Fagundes, who joined OneSPIN as Ph.D. candidate </span>     
-     
-                 </div>
-           </li>
-
-
-<li><div class="content-text">    
-  <span>20/09/2024 We have <a class="linkedin" href="assets/img/gallery/img-29.png" target="_blank"> imaged carbon atoms </a>  with our STM!  The size of the image is 10 nm by 10 nm. Thanks to Natalia Alyabyeva, our STM expert! </span>     
-     
-                 </div>
-           </li>
-
-
-<li><div class="content-text">    
-  <span>06/08/2024 Big news recently. We have received our  <a class="linkedin" href="assets/img/gallery/img-31.JPG" target="_blank"> scanning tunneling microscope (STM) head </a>. It is a custom-made Panscan head from RHK Technology. </span>     
-     
-                 </div>
-           </li>
-
-<li><div class="content-text">    
-  <span>15/07/2024 Our new,  <a class="linkedin" href="assets/img/gallery/img-26.JPG" target="_blank"> continuous-wave laser diode  </a> from Thorlabs has arrived. It is temperature controlled in order to ensure wavelength stability. It will be used for steady state photoluminescence measurements. </span>     
-     
-                 </div>
-           </li>
-
-
-
-<li><div class="content-text">    
-  <span>23/05/2024 We have just finished the first run of experiments at T=3.6 K. So far so good! </span>     
-     
-                 </div>
-           </li>
-
-
-<li><div class="content-text">    
-  <span>22/03/2024 The cryostat has been delivered and installed! It is an  <a class="linkedin" href="assets/img/gallery/img-23.JPG" target="_blank">  Optidry250  </a> from MyCryoFirm. It reaches a base temperature of 3.18 K. </span>     
-     
-                 </div>
-           </li>
-
-<li><div class="content-text">    
-  <span>27/02/2024 Today we received the  <a class="linkedin" href="assets/img/gallery/img-22.JPG" target="_blank">  double spectrometer. </a> </span>     
-     
-                 </div>
-           </li>
-
-
-<li><div class="content-text">    
-  <span>01/01/2024 Today is the official start date for OneSPIN! </span>     
-     
-                 </div>
-           </li>
-
-  <li class="year-sep"><strong>2023</strong></li>
-
-
-
-<li><div class="content-text">    
-  <span>04/12/2023 Today we received the  <a class="linkedin" href="assets/img/gallery/img-21.JPG" target="_blank">  optical table. </a> </span>     
-     
-                 </div>
-           </li>
-
- <li><div class="content-text">    
-  <span>28/11/2023 We received a supercontinuum laser from NKT. Here a  <a class="linkedin" href="assets/img/gallery/Wavelengthscan.mp4" target="_blank">  video while scanning the wavelength from 400 nm to 1100 nm. </a> This
-tunable laser will be used to perform photoluminescence excitation spectroscopy of single photon etmitters.</span>     
-     
-                 </div>
-           </li> 
-
-<li><div class="content-text">    
-  <span>13/10/2023 Equipment is starting to arrive! We received a  <a class="linkedin" href="assets/img/gallery/img-18.JPG" target="_blank">  single photon counting system </a>, <a class="linkedin" href="assets/img/gallery/img-19.JPG" target="_blank"> a RF ultra high-power generator </a> and <a class="linkedin" href="assets/img/gallery/img-17.JPG" target="_blank">  a voltage/sourcemeter. </a> </span>     
-     
-                 </div>
-           </li>
-
-
-<li><div class="content-text">    
-  <span>29/09/2023 We have just mounted the  <a class="linkedin" href="assets/img/gallery/img-16.JPG" target="_blank">  shelve for the optical table. </a> </span>     
-     
-                 </div>
-           </li>
-
-
-<li><div class="content-text">    
-  <span>20/09/2023 The experimental room has been  <a class="linkedin" href="assets/img/gallery/img-15.JPG" target="_blank">  cleaned up  </a>. It is now ready to receive the optical table!  </span>     
-     
-                 </div>
-           </li>
-    
-
-<li><div class="content-text">    
-  <span>19/09/2023 We just received our  <a class="linkedin" href="assets/img/gallery/img-14.JPG" target="_blank">  single photon avalanche photodiode !  </a>  </span>     
-     
-                 </div>
-           </li>
-
-
-	<li>
-                  <div class="content-text">         
-                   <span>01/09/2023 Fabian Cadiz has been promoted to professor. </span>     
-                  </div>
-                </li>
-
-
-<li><div class="content-text">    
-  <span>13/07/2023 The future <a class="linkedin" href="assets/img/gallery/piece1.JPG" target="_blank">  experimental room  </a> is being prepared! </span>     
-     
-                 </div>
-           </li>
-
-
- 		<li>
-                  <div class="content-text">         
-                   <span>04/07/2023 The OneSPIN website is now online!</span>     
-                  </div>
-                </li>
-
-
-        
-              </ul>
-            </div>
-          </div>
-
-
-  
-    <!-- News Section End -->
-
-
-
-
-    <!-- Team -->
-    <section id="team" class="teaching section-padding">
-      <h2 class="section-title wow flipInX" data-wow-delay="0.4s">OneSPIN team (Electrons, Photons, Surfaces group) </h2>
-<p style="text-align:justify"> The OneSPIN project will be guided by the P.I. with the support of the 2D materials activity of PMC. Below is a list of people directly involved in this topic. </p>  
-<br>
-     
-<div class="container">
-        <div class="row">
-
-      <!-- Team item -->
-    <div class="col-md-6 col-lg-4 col-xs-12">
-   <div class="services-item wow fadeInDown" data-wow-delay="0.3s">
- <div class="icon">
-                <i class="icon-people"></i>
-              </div>
-  <div class="services-content">
-                <p><b>PERMANENT STAFF</b></p>
-<br>
-<p><a href="https://pmc.polytechnique.fr/spip.php?article763" target="_blank"> Fabian CADIZ </a>, Professor at Ecole polytechnique </p>
-<br>
-<p><a href="https://pmc.polytechnique.fr/spip.php?article661" target="_blank"> Fausto SIROTTI </a>, Director of research at CNRS </p>
-<br>
-<p><a href="https://pmc.polytechnique.fr/spip.php?article1263" target="_blank"> Natalia ALYABYEVA </a>, CNRS research engineer </p>
-<br>
-<p><a href="https://pmc.polytechnique.fr/spip.php?article1422&lang=en" target="_blank"> Leonard SCHUE </a>, Research engineer at Ecole polytechnique </p>
-<br>
-<p><a href="https://pmc.polytechnique.fr/spip.php?article62" target="_blank"> Alistair ROWE </a>, CNRS researcher </p>
-<br>
-
-
- 
-
-</div>
-</div>
-</div>
-
-    
-          <div class="col-md-6 col-lg-4 col-xs-12">
-            <div class="services-item wow fadeInDown" data-wow-delay="0.3s">
-              <div class="icon">
-                <i class="icon-graduation"></i>
-              </div>
-              <div class="services-content">
-                <p><b>Ph.D. STUDENTS AND POSTDOCS </b></p>
-<br>
-             
-
-
- <p>Michele PERLANGELI, Post-doc financed by OneSPIN </p>
-<br>
-
-
-<p><a href="https://pmc.polytechnique.fr/spip.php?article1482" target="_blank"> Gyeongjun LEE </a>, 3rd year Ph.D. candidate at Ecole polytechnique </p>
-<br>
-
- <p>Bara NIANG, Ph.D. student financed by Quantum-Saclay </p>
-
-
-
-              </div>
-            </div>
-          </div>
-
-
-
-
-
-       
-          <div class="col-md-6 col-lg-4 col-xs-12">
-            <div class="services-item wow fadeInDown" data-wow-delay="0.6s">
-              <div class="icon">
-                <i class="icon-wrench"></i>
-              </div>
-              <div class="services-content">
-                <p><b>TECHNICAL SUPPORT </b></p>
-
-<br>
-                  <p><a href="https://pmc.polytechnique.fr/spip.php?article1511&lang=en" target="_blank"> Thierry PEPIN-DONAT</a>, Mechanical conception </p>
-<br>
-                      <p><a href="https://pmc.polytechnique.fr/spip.php?article453" target="_blank"> Didier LENOIR </a>, Electrical conception and wiring </p>
-
-<br>
-
-              </div>
-
-
- <div class="icon">
-                <i class="icon-badge"></i>
-              </div>
-
-
- <div class="services-content">
-                <p><b>FORMER MEMBERS </b></p>
-
-<br>
-
- <p><a href="https://pmc.polytechnique.fr/spip.php?article1592" target="_blank"> Antoine BOREL</a>, Post-doc financed by OneSPIN </p>
-<br>
-
-	 
-                  <p> Sangjun PARK, Ph.D 2019-2022 </p>
-<br>
-
- <p>Irene ARMESTO MENDEZ, Bachelor thesis 2026 financed by OneSPIN </p>
-<br>
-
-                      <p> Magdalena JANKOWSKA, Bachelor thesis 2024 </p>
-<br>
-             <p> Mahima SRIVASTAVA, Bachelor thesis 2023 </p>
-<br>
- <p> Ralph CATHCART, Master student ICFP  </p>
-<br>
-
-              </div>
-
-
-
-
-            </div>
-          </div>
-      
-
-
-
-
-
-
-
-
-<br>
-<div style="text-align:center;">
-  <img src="assets/img/gallery/img-42.jpg" style="width:100%">
-  <div style="font-size:small; color:gray;">Top: Alexis Fagundes, Thierry Pépin-Donat, Fausto Sirotti, Fabian Cadiz, Nathalie Mitieus. Bottom: Gyeongjun Lee, Antoine Borel. Photographer: Jérémy Barande.</div>
-</div>
-<br>
-   
-        
-
-
-
-    </section>
-    <!-- Teaching section End -->
-
-  
-
-    <!-- Equipment -->
-    <section id="equipment" class="section-padding"> 
-      <!-- Container Starts -->
-      <div class="container">        
-        <h2 class="section-title wow flipInX" data-wow-delay="0.4s">Equipment</h2>
-        <div class="row">          
-          <div class="col-md-12">
-
-
-<p style="text-align:justify"> In 2017, Fabian brought a new research activity to École Polytechnique: the study of the optical properties of excitons in 2D semiconductors such as MoS₂ and WS₂.
- Soon after joining the PMC lab, Fabian set up a system to mechanically exfoliate van der Waals crystals and deterministically transfer single layers onto any kind of substrate in a well-controlled atmosphere. 
-To obtain high-quality samples, 2D layers are encapsulated with very thin hexagonal boron nitride flakes. These materials have been studied by our team using a hyperspectral microscopy experiment that works with 
-polarized light at low temperatures. By exploiting the optical selection rules, this experiment allows us to explore charge, spin, and valley dynamics in a variety of semiconductors at the micron scale. 
-In the OneSPIN project, we aim to downscale these studies to single spins. We plan to integrate a scanning tunneling luminescence microscope inside an optical cryostat equipped with superconducting magnets. 
-The goal is to simultaneously probe the atomic environment of defects and their optical and spin properties. Here is a list of the equipment relevant to this project. </p>
-
-
-<br>
-<div style="text-align:center;">
-  <img src="assets/img/gallery/img-38.jpg" style="width:100%">
-  <div style="font-size:small; color:gray;"> Our custom-made scanning tunneling luminescence microscope. Photographer: Jérémy Barande.</div>
-</div>
-<br>
-   
-
-
-<style>
-body {
-  font-family: Verdana, sans-serif;
-  margin: 0;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-.row > .column {
-  padding: 0 8px;
-}
-
-.row:after {
-  content: "";
-  display: table;
-  clear: both;
-}
-
-.column {
-  float: left;
-  width: 25%;
-}
-
-/* The Modal (background) */
-.modal {
-  display: none;
-  position: fixed;
-  z-index: 1;
-  padding-top: 150px;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  overflow: auto;
-  background-color: white;
-}
-
-/* Modal Content */
-.modal-content {
-  position: relative;
-  background-color: #fefefe;
-  margin: auto;
-  padding: 0;
-  width: 90%;
-  max-width: 1200px;
-}
-
-/* The Close Button */
-.close {
-  color: white;
-  position: absolute;
-  top: 10px;
-  right: 25px;
-  font-size: 35px;
-  font-weight: bold;
-}
-
-.close:hover,
-.close:focus {
-  color: #999;
-  text-decoration: none;
-  cursor: pointer;
-}
-
-.mySlides {
-  display: none;
-}
-
-.cursor {
-  cursor: pointer;
-}
-
-/* Next & previous buttons */
-.prev,
-.next {
-  cursor: pointer;
-  position: absolute;
-  top: 40%;
-  width: auto;
-  padding: 16px;
-  margin-top: -50px;
-  color: white;
-  font-weight: bold;
-  font-size: 20px;
-  transition: 0.6s ease;
-  border-radius: 0 3px 3px 0;
-  user-select: none;
-  -webkit-user-select: none;
-}
-
-/* Position the "next button" to the right */
-.next {
-  right: 0;
-  border-radius: 3px 0 0 3px;
-}
-
-/* On hover, add a black background color with a little bit see-through */
-.prev:hover,
-.next:hover {
-  background-color: white;
-}
-
-/* Number text (1/3 etc) */
-.numbertext {
-  color: white;
-  font-size: 18px;
-  padding: 8px 12px;
-  position: absolute;
-  top: 0;
-}
-
-img {
-  margin-bottom: 2px;
-}
-
-.caption-container {
-  text-align: center;
-  background-color: white;
-  padding: 2px 16px;
-  color: black;
-}
-
-.demo {
-  opacity: 0.6;
-}
-
-.active,
-.demo:hover {
-  opacity: 1;
-}
-
-img.hover-shadow {
-  transition: 0.3s;
-}
-
-.hover-shadow:hover {
-  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
-}
-</style>
-
-
-
-
-<div class="row">
-  <div class="column">
-    <img src="assets/img/gallery/samplefab.png" style="width:100%" onclick="openModal();currentSlide(1)" class="hover-shadow cursor">
-  </div>
-  <div class="column">
-    <img src="assets/img/gallery/lasers.png" style="width:100%" onclick="openModal();currentSlide(6)" class="hover-shadow cursor">
-  </div>
-  <div class="column">
-    <img src="assets/img/gallery/photolum.png" style="width:100%" onclick="openModal();currentSlide(10)" class="hover-shadow cursor">
-  </div>
-  <div class="column">
-    <img src="assets/img/gallery/stl.png" style="width:100%" onclick="openModal();currentSlide(13)" class="hover-shadow cursor">
-  </div>
-</div>
-
-
-
-<div id="myModal" class="modal">
-  <span class="close cursor" onclick="closeModal()">&times;</span>
-  <div class="modal-content">
-
-
-    <div class="mySlides">
-      <div class="numbertext">1 / 13</div>
-<img src="assets/img/gallery/sample-1.png" style='width:100%'/>
-
- <div class="text">2D samples are obtained via mechanical exfoliation (i.e. the "scotch tape method"). Deterministic transfer of 2D flakes onto a desired transfer is mediated by the use of PDMS stamps under an optical microscope. 
-We have currently two such transfer systems: one is home-built whereas the other is a modified version of hqgraphene's manual transfer system. </div>
- </div>
-
-
-
-    <div class="mySlides">
-      <div class="numbertext">2 / 13</div>
-<video width="100%"  controls>
-  <source src="assets/img/gallery/samplevid1.mp4" type="video/mp4">
-</video>
-      <div class="text"> The optical microscope of our transfer system has two output cameras. The image on the left is the reflection of a broad light source off the substrate's surface,
-and shows the presence of several TMD flakes of varying thicknesses. The image on the right is obtained after putting a longpass filter in front of the second camera, so that only the photoluminescence
-is recorded. In this way, monolayers are inmediately identified as they are much brighter in luminescence than bi (or more) layers. </div>
-</div>
-
-
-
-
-    <div class="mySlides">
-      <div class="numbertext">3 / 13</div>
-   <img src="assets/img/gallery/sample-3.png" style='width:100%'/>
- <div class="text">Our first version of the transfer system lies inside a glovebox filled with nitrogen gas. The oxygen levels are kept below 1 ppm, and water levels typically below 5 ppm. This station was installed
-in October 2020. </div>
+      <p class="hero-sub"><span style="font-size: 1.15em;">Atomic scale coherent manipulation of the electron spin in semiconductors</span></p>
+      <p class="hero-pi">PI: Fabian Cadiz, Professor, Ecole polytechnique</p>
+      <p class="hero-links">
+        <a class="btn" href="https://pmc.polytechnique.fr/" target="_blank">PMC Lab</a>
+        <a class="pill" href="https://orcid.org/0000-0002-4773-8147" target="_blank">ORCID</a>
+        <a class="pill" href="https://www.linkedin.com/in/fabi%C3%A1n-c%C3%A1diz-138a474b/" target="_blank">LinkedIn</a>
+        <a class="pill" href="https://scholar.google.com/citations?hl=en&amp;user=MofWWDMAAAAJ" target="_blank">Google Scholar</a>
+      </p>
     </div>
-    
-    <div class="mySlides">
-      <div class="numbertext">4 / 13</div>
-    <img src="assets/img/gallery/sample-4.png" style='width:100%'/>
- <div class="text">The transfer system inside the glovebox now incorporates the sample positioning system of hqgraphene, allowing for temperature control, vacuum holding of the sample, and precise sample positioning.  </div>
-    </div>
+  </section>
 
-   <div class="mySlides">
-      <div class="numbertext">5 / 13</div>
-    <img src="assets/img/gallery/sample-5.png" style='width:100%'/>
- <div class="text">Our second transfer system is installed below a laminar flow, preventing dust from contaminating the working space. The microscope is a modified version of hqgraphene's manual transfer system, allowing for simultaneous visualization of
-the sample's surface and of the photoluminescence.  </div>
-    </div>
+  <main>
 
-
-<div class="mySlides">
-      <div class="numbertext">6 / 13</div>
-    <img src="assets/img/gallery/lasers-1.png" style='width:100%'/>
- <div class="text">Tunable cw dye laser, 570 nm - 620 nm  </div>
-    </div>
-
-<div class="mySlides">
-      <div class="numbertext">7 / 13</div>
-    <img src="assets/img/gallery/lasers-2.png" style='width:100%'/>
- <div class="text">Tunable cw dye laser, 570 nm - 620 nm  </div>
-    </div>
-
-<div class="mySlides">
-      <div class="numbertext">8 / 13</div>
-    <img src="assets/img/gallery/img-28.JPG" style='width:100%'/>
- <div class="text">Cw laser diode, 514.5 nm. Fibered and temperature controlled. </div>
-    </div>
-
-<div class="mySlides">
-      <div class="numbertext">9 / 14</div>
-<video width="100%"  controls>
- <source src="assets/img/gallery/Wavelengthscan.mp4" type="video/mp4">
-</video>
- <div class="text">Tunable NKT Supercontinuum laser, 400 nm - 1100 nm  </div>
-    </div>
-
-<div class="mySlides">
-      <div class="numbertext">10 / 14</div>
-    <img src="assets/img/gallery/img-25.PNG" style='width:100%'/>
- <div class="text">Sample holder mounted on a X-Y-Z piezo-stack with a vacuum-compatible microscope objective.    </div>
-    </div>
-
-<div class="mySlides">
-      <div class="numbertext">11 / 14</div>
-    <img src="assets/img/gallery/img-40.jpg" style='width:100%'/>
- <div class="text">Home-built polarized micro-photoluminescence setup.  </div>
-    </div>
-
-
-<div class="mySlides">
-      <div class="numbertext">12 / 14</div>
-    <img src="assets/img/gallery/img-24.JPG" style='width:100%'/>
- <div class="text">Closed-circuit helium optical cryostat. T=3 K - 300 K.  </div>
-    </div>
-
-
-<div class="mySlides">
-      <div class="numbertext">13 / 14</div>
-    <img src="assets/img/gallery/img-41.jpg" style="width:100%; display: block; margin-left: auto; margin-right: auto;"/>
- <div class="text">Custom-made scanning tunneling luminescence microscope.   </div>
-    </div>
-
-<div class="mySlides">
-      <div class="numbertext">14 / 14</div>
-    <img src="assets/img/gallery/img-39.jpg" style="width:100%; display: block; margin-left: auto; margin-right: auto;"/>
- <div class="text">Custom-made scanning tunneling luminescence microscope.  </div>
-    </div>
-
-
-<br>
-    <button class="btn btn-primary" onclick="$('#myModal').hide()">close</button>
-    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-    <a class="next" onclick="plusSlides(1)">&#10095;</a>
-
-   
-
-    <div class="row">
-  <div class="column">
-      <img class="demo cursor" src="assets/img/gallery/samplefab.png" style="width:100%" onclick="currentSlide(1)" alt="Sample fabrication">
-    </div>
-    <div class="column">
-      <img class="demo cursor" src="assets/img/gallery/lasers.png" style="width:100%" onclick="currentSlide(6)" alt="Lasers">
-    </div>
-    <div class="column">
-      <img class="demo cursor" src="assets/img/gallery/photolum.png" style="width:100%" onclick="currentSlide(10)" alt="Photoluminescence">
-    </div>
-    <div class="column">
-      <img class="demo cursor" src="assets/img/gallery/stl.png" style="width:100%" onclick="currentSlide(13)" alt="Scanning tunneling luminescence">
-    </div>
-  </div>
-</div>
- 
-
-
-
-
-
-
-
-
-<script>
-function openModal() {
-  document.getElementById("myModal").style.display = "block";
-}
-
-function closeModal() {
-  document.getElementById("myModal").style.display = "none";
-}
-
-var slideIndex = 1;
-showSlides(slideIndex);
-
-function plusSlides(n) {
-  showSlides(slideIndex += n);
-}
-
-function currentSlide(n) {
-  showSlides(slideIndex = n);
-}
-
-function showSlides(n) {
-  var i;
-  var slides = document.getElementsByClassName("mySlides");
-  var dots = document.getElementsByClassName("demo");
-  var captionText = document.getElementById("caption");
-  if (n > slides.length) {slideIndex = 1}
-  if (n < 1) {slideIndex = slides.length}
-  for (i = 0; i < slides.length; i++) {
-      slides[i].style.display = "none";
-  }
-  for (i = 0; i < dots.length; i++) {
-      dots[i].className = dots[i].className.replace(" active", "");
-  }
-  slides[slideIndex-1].style.display = "block";
-  dots[slideIndex-1].className += " active";
-  captionText.innerHTML = dots[slideIndex-1].alt;
-}
-</script>
-    
-
-
-
-
-
-
-</section>         
-
-   
-
-
-
-
-
-
-
-    <!-- Contact Section Start -->
-    <section id="contact-publications" class="section-padding">    
-      <div class="contact-form">
-        <div class="container">
-          <div class="row contact-form-area wow fadeInUp" data-wow-delay="0.4s">          
-            <div class="row contact-form-area wow fadeInUp" data-wow-delay="0.4s">
-
-  <!-- LEFT: CONTACT -->
-  <div class="col-md-6 col-lg-6 col-sm-12">
-    <div class="footer-right-area wow fadeIn">
-      <h2>Contact Address</h2>
-
-      <div class="footer-right-contact">
-
-        <div class="single-contact">
-          <div class="contact-icon">
-            <i class="fa fa-map-marker"></i>
-          </div>
-          <p>Laboratoire PMC, École polytechnique, 91120 Palaiseau, France</p>
-        </div>
-
-        <div class="single-contact">
-          <div class="contact-icon">
-            <i class="fa fa-envelope"></i>
-          </div>
-          <p>
-            <a href="mailto:fabian.cadiz@polytechnique.edu">
-              fabian.cadiz@polytechnique.edu
-            </a>
+    <section id="about" class="sec" data-nav="">
+      <div class="wrap about">
+        <aside class="about-side">
+          <img class="about-logo" src="assets/img/onespin.png" alt="OneSPIN logo" data-w="" style="display: block; margin-left: auto; margin-right: auto; position: relative; z-index: 2; left: 72%; top: 21px;" data-free="">
+          <dl class="facts" data-free="" style="position: relative; z-index: 2; left: 74.7%; top: 54px;">
+            <dt>Funding</dt><dd>ERC Starting Grant 2022</dd>
+            <dt>Start date</dt><dd>1 January 2024</dd>
+            <dt>Duration</dt><dd>5 years</dd>
+            <dt>Lab</dt><dd>PMC, École polytechnique</dd>
+          </dl>
+        </aside>
+        <div class="about-main prose" data-w="" style="margin-left: auto; margin-right: auto;">
+          <h2>About</h2>
+          <p class="lead">Welcome!</p>
+          <p style="text-align: justify;">OneSPIN is a project funded by the European research council (ERC Starting Grant 2022). It lies at the junction of two active fields which are the engineering of optically-active point defects and the development of new local probe techniques. In this project we propose to coherently probe single electronic spins localized at point-centres in 2D semiconductors and to engineer their atomic environment.</p>
+          <p style="text-align: justify;">To achieve this ambitious goal, we will develop a novel approach based on a unique scanning tunneling microscopy technique which allows for the engineering, excitation and optical detection of single spin resonance. This approach provides a solution to the current lack of tools capable of simultaneously recording the atomic and electronic structure of defects, their optoelectronic response, and the coherence properties of their spins.</p>
+          <p>The start date is January 1st, 2024 for a total duration of 5 years.</p>
+          <h3>About the Principal Investigator</h3>
+          <p style="text-align: justify;">Fabian Cadiz is Professor at the physics department of Ecole Polytechnique (IP Paris). He carried out his Ph.D. at the Laboratory of Condensed Matter Physics (Ecole Polytechnique/CNRS), and was awarded the École Polytechnique Thesis Award (2016). He then conducted a two year post-doc at Xavier Marie's group at LPCNO (Paul Sabatier University/INSA/CNRS).</p>
+          <p style="text-align: justify;">Since 2017, he has been building up a new research activity at IP Paris that explores the physics of novel 2D materials at the <a href="https://pmc.polytechnique.fr/spip.php?article549&amp;lang=en" target="_blank">Optoelectronics of low-dimensional semiconductors (OptoS) group</a>. To develop this new activity, Fabian Cadiz was awarded a Young Researcher Grant from the French National Research Agency for the <a href="https://anr.fr/Project-ANR-18-CE24-0011" target="_blank">SpinCAT project (ANR Young researcher Grant, 2018-2023)</a>. His work has led to major contributions in the fields of spin physics in semiconductors, with the publication of articles in scientific journals such as Physical Review Letters, Nature communications, Nano Letters, and 2D materials. For a full list of publications, <a href="https://scholar.google.fr/citations?hl=fr&amp;user=MofWWDMAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank">click here</a>.</p>
+          <p class="orcid"><a href="https://orcid.org/0000-0002-4773-8147" target="_blank" rel="me noopener">ORCID: 0000-0002-4773-8147</a></p>
+          <p class="buttons">
+            <a class="btn" href="https://pmc.polytechnique.fr/spip.php?article764" target="_blank">More info</a>
+            <a class="btn btn-ghost" href="mailto:fabian.cadiz@polytechnique.edu">Contact</a>
           </p>
         </div>
-
-        <div class="single-contact">
-          <div class="contact-icon">
-            <i class="fa fa-phone"></i>
-          </div>
-          <p>+33 1 69 33 47 66</p>
-        </div>
-
       </div>
-    </div>
-  </div>
-
-  <!-- RIGHT: PUBLICATIONS -->
-  <div class="col-md-6 col-lg-6 col-sm-12">
-    <div class="footer-right-area wow fadeIn">
-      <h2>Selected Publications</h2>
-
-      <ul class="pub-list">
-        <li>
-          <a href="https://iopscience.iop.org/article/10.1088/2053-1583/ae571d">High-temperature activation of single-photon emitters in monolayer WS2</a><br>
-          <span>2D materials, 2026</span>
-        </li>
-
-        <li>
-          <a href="https://www.nature.com/articles/s42005-022-00850-1">Efficient valley polarization of charged excitons and resident carriers in Molybdenum disulfide monolayers by optical pumping</a><br>
-          <span>Communications Physics, 2022</span>
-        </li>
-
-        <li>
-          <a href="https://www.nature.com/articles/s41467-021-25747-5">Spin/valley pumping of resident electrons in WSe2 and WS2 monolayers</a><br>
-          <span>Nature communications, 2021</span>
-        </li>
-
-        <li>
-          <a href="https://journals.aps.org/prx/abstract/10.1103/PhysRevX.7.021026">Excitonic Linewidth Approaching the Homogeneous Limit in MoS2-Based van der Waals Heterostructures</a><br>
-          <span>Physical Review X, 2017</span>
-        </li>
-      </ul>
-
-    </div>
-  </div>
-
-</div>
     </section>
-    <!-- Contact Section End -->
 
-<br>
- 
+    <section id="news" class="sec sec-mist is-centered" data-nav="">
+      <div class="wrap">
+        <h2>News</h2>
+        <ol class="news" data-list="news">
+      <li class="news-year">2026</li>
+      <li class="news-item" data-item=""><time>24/11/2026</time><div class="news-text">Congratulations to Gyeongjun Lee for defending his Ph.D. thesis! Good job!</div></li>
+      <li class="news-item" data-item=""><time>09/10/2026</time><div class="news-text" style="text-align: justify;">The STM head, now with his beautiful helmet, is being tested inside the cryostat, <a href="assets/img/gallery/img-55.jpeg" target="_blank"> see here </a>.</div></li>
+      <li class="news-item" data-item=""><time>08/10/2026</time><div class="news-text">Fabian gave a talk at the thematic day on Optics and photonics of the Saclay Plateau community of the "Institut Intégratif des Matériaux" (2IM).</div></li>
+      <li class="news-item" data-item=""><time>01/10/2026</time><div class="news-text">Welcome to Bara Niang, who starts his Ph.D. adventure today!</div></li>
+      <li class="news-item" data-item=""><time>30/09/2026</time><div class="news-text"><a href="assets/img/gallery/img-56.jpeg" target="_blank"> Leonard </a> gave a talk at the 2D+ Workshop in Lyon.</div></li>
+      <li class="news-item" data-item=""><time>20/09/2026</time><div class="news-text">Welcome to Giulia Giovanelli, visiting Ph.D. student from University of Modena.</div></li>
+      <li class="news-item" data-item=""><time>01/09/2026</time><div class="news-text">Farewell to Antoine.</div></li>
+      <li class="news-item" data-item=""><time>26/06/2026</time><div class="news-text">Congralutations to Antoine, who got recruted as an assistant professor at Sorbonne Université!</div></li>
+      <li class="news-item" data-item=""><time>07/06/2026</time><div class="news-text">Congralutations to Bara for his Ph.D. scolarship funded by Quantum Saclay! He will join our team for a three year adventure.</div></li>
+      <li class="news-item" data-item=""><time>17/04/2026</time><div class="news-text">We had the honor to represent the quantum research activities of École polytechnique during the visit of the <a href="https://www.polytechnique.edu/actualites/la-ministre-des-armees-lx-sur-le-quantique" target="_blank"> French Minister of the Armed Forces. </a></div></li>
+      <li class="news-item" data-item=""><time>14/04/2026</time><div class="news-text">Our article on High-temperature activation of quantum emitters in WS2 has been published in the journal <a href="https://doi.org/10.1088/2053-1583/ae571d" target="_blank"> 2D Materials. </a></div></li>
+      <li class="news-item" data-item=""><time>07/04/2026</time><div class="news-text">Welcome to Ralph Cathcart and Bara Niang, who joined the team for their Master internship.</div></li>
+      <li class="news-item" data-item=""><time>12/03/2026</time><div class="news-text">Fabian gave a talk at the <a href="https://quantumday2026.sciencesconf.org" target="_blank"> Quantum-Saclay day. </a></div></li>
+      <li class="news-item" data-item=""><time>22/01/2026</time><div class="news-text">Just received an electrically tunable lens from optotune! <br><br> <img alt="Tunable lens test" loading="lazy" src="assets/img/gallery/tunable_lens.gif" style="max-width: 20%; height: auto;"> <br> <br> It will be used to correct for the chromatic aberration of our objective.</div></li>
+      <li class="news-item" data-item=""><time>13/01/2026</time><div class="news-text">We are testing the STM head for the first time at cryogenic temperatures. <a href="assets/img/gallery/img-52.JPG" target="_blank"> See how it looks! </a>. All the electrical connections are working, thanks to Didier for the cabling!</div></li>
+      <li class="news-item" data-item=""><time>12/01/2026</time><div class="news-text">Welcome to <a href="assets/img/gallery/img-53.JPG" target="_blank"> Irene! </a> She have just joined the team for her Bachelor thesis.</div></li>
+      <li class="news-year">2025</li>
+      <li class="news-item" data-item=""><time>22/12/2025</time><div class="news-text">Testing our new home-build <a href="assets/img/gallery/img-51.jpg" target="_blank"> sample holder </a> that includes a coplanar waveguide for ODMR experiments. The test on NV centers in diamond were successful!</div></li>
+      <li class="news-item" data-item=""><time>19/12/2025</time><div class="news-text">Congratulations to Gyeongjun for his first PhD's article! Check the <a href="https://arxiv.org/abs/2512.16579" target="_blank"> preprint </a> on arXiv.</div></li>
+      <li class="news-item" data-item=""><time>10/12/2025</time><div class="news-text">Testing our <a href="assets/img/gallery/img-50.jpg" target="_blank"> pulse and delay generator </a> from Quantum Composer.</div></li>
+      <li class="news-item" data-item=""><time>26/11/2025</time><div class="news-text"><a href="assets/img/web/img-47.jpg" target="_blank"> Michele </a> gave a talk at the HOWDI Workshop and <a href="assets/img/web/img-48.jpg" target="_blank"> Alexis </a> presented in the poster session. Later, a <a href="assets/img/web/img-49.jpg" target="_blank"> clash </a> happened between the PhD and the postdocs.</div></li>
+      <li class="news-item" data-item=""><time>25/11/2025</time><div class="news-text"><a href="assets/img/web/img-45.jpg" target="_blank"> Antoine </a> and <a href="assets/img/web/img-46.jpg" target="_blank"> Gyeongjun </a> presented at the HOWDI workshop at Sete.</div></li>
+      <li class="news-item" data-item=""><time>20/11/2025</time><div class="news-text">Fabian's book on <a "="" href="https://link.springer.com/book/10.1007/978-3-031-86785-9" target="_blank"> Electrodynamics </a> is published today by Springer nature.</div></li>
+      <li class="news-item" data-item=""><time>17/11/2025</time><div class="news-text">OneSPIN is highlited in the news of Ecole polytechnique! Click <a href="https://www.polytechnique.edu/en/news/single-quantum-systems-semiconductors" target="_blank"> here </a> to read the article.</div></li>
+      <li class="news-item" data-item=""><time>17/11/2025</time><div class="news-text">A few more details to fix and our <a href="assets/img/gallery/img-44.jpg" target="_blank"> STM/AFM </a> will go into an ultra-high-vacuum chamber!</div></li>
+      <li class="news-item" data-item=""><time>01/10/2025</time><div class="news-text">Welcome to Michele Perlangeli! He has joined OneSPIN as a post-doctoral researcher.</div></li>
+      <li class="news-item" data-item=""><time>05/06/2025</time><div class="news-text">We have installed the vector magnet <a href="assets/img/web/img-43.jpg" target="_blank"> inside the cryostat. </a></div></li>
+      <li class="news-item" data-item=""><time>26/05/2025</time><div class="news-text">Onespinners are working hard <a href="assets/img/gallery/img-36.jpg" target="_blank"> (see here). </a> The STM microscope is being mounted on <a href="assets/img/gallery/img-37.jpg" target="_blank"> its cryostat-compatible holder. </a></div></li>
+      <li class="news-item" data-item=""><time>05/02/2025</time><div class="news-text">We received our <a href="assets/img/gallery/img-34.JPG" target="_blank"> vector magnet. </a> See how beautiful it is <a href="assets/img/gallery/img-35.JPG" target="_blank"> here. </a></div></li>
+      <li class="news-item" data-item=""><time>03/02/2025</time><div class="news-text">Welcome to Antoine Borel! He has joined OneSPIN as a post-doctoral researcher.</div></li>
+      <li class="news-year">2024</li>
+      <li class="news-item" data-item=""><time>20/12/2024</time><div class="news-text">We have recorded our first <a href="assets/img/gallery/img-33.png" target="_blank"> Larmor precession </a>. Here an ensemble of electron spins precess under the influence of an external magnetic field.</div></li>
+      <li class="news-item" data-item=""><time>17/12/2024</time><div class="news-text">Today the installation of the <a href="assets/img/gallery/img-32.JPG" target="_blank"> 3T superconducting magnet </a> has been made. It will provide a static magnetic field for spin resonance experiments.</div></li>
+      <li class="news-item" data-item=""><time>01/10/2024</time><div class="news-text">Welcome to Alexis Fagundes, who joined OneSPIN as Ph.D. candidate</div></li>
+      <li class="news-item" data-item=""><time>20/09/2024</time><div class="news-text">We have <a href="assets/img/gallery/img-29.png" target="_blank"> imaged carbon atoms </a> with our STM! The size of the image is 10 nm by 10 nm. Thanks to Natalia Alyabyeva, our STM expert!</div></li>
+      <li class="news-item" data-item=""><time>06/08/2024</time><div class="news-text">Big news recently. We have received our <a href="assets/img/gallery/img-31.JPG" target="_blank"> scanning tunneling microscope (STM) head </a>. It is a custom-made Panscan head from RHK Technology.</div></li>
+      <li class="news-item" data-item=""><time>15/07/2024</time><div class="news-text">Our new, <a href="assets/img/gallery/img-26.JPG" target="_blank"> continuous-wave laser diode </a> from Thorlabs has arrived. It is temperature controlled in order to ensure wavelength stability. It will be used for steady state photoluminescence measurements.</div></li>
+      <li class="news-item" data-item=""><time>23/05/2024</time><div class="news-text">We have just finished the first run of experiments at T=3.6 K. So far so good!</div></li>
+      <li class="news-item" data-item=""><time>22/03/2024</time><div class="news-text">The cryostat has been delivered and installed! It is an <a href="assets/img/gallery/img-23.JPG" target="_blank"> Optidry250 </a> from MyCryoFirm. It reaches a base temperature of 3.18 K.</div></li>
+      <li class="news-item" data-item=""><time>27/02/2024</time><div class="news-text">Today we received the <a href="assets/img/gallery/img-22.JPG" target="_blank"> double spectrometer. </a></div></li>
+      <li class="news-item" data-item=""><time>01/01/2024</time><div class="news-text">Today is the official start date for OneSPIN!</div></li>
+      <li class="news-year">2023</li>
+      <li class="news-item" data-item=""><time>04/12/2023</time><div class="news-text">Today we received the <a href="assets/img/gallery/img-21.JPG" target="_blank"> optical table. </a></div></li>
+      <li class="news-item" data-item=""><time>28/11/2023</time><div class="news-text">We received a supercontinuum laser from NKT. Here a <a href="assets/img/gallery/Wavelengthscan.mp4" target="_blank"> video while scanning the wavelength from 400 nm to 1100 nm. </a> This tunable laser will be used to perform photoluminescence excitation spectroscopy of single photon etmitters.</div></li>
+      <li class="news-item" data-item=""><time>13/10/2023</time><div class="news-text">Equipment is starting to arrive! We received a <a href="assets/img/gallery/img-18.JPG" target="_blank"> single photon counting system </a>, <a href="assets/img/gallery/img-19.JPG" target="_blank"> a RF ultra high-power generator </a> and <a href="assets/img/gallery/img-17.JPG" target="_blank"> a voltage/sourcemeter. </a></div></li>
+      <li class="news-item" data-item=""><time>29/09/2023</time><div class="news-text">We have just mounted the <a href="assets/img/gallery/img-16.JPG" target="_blank"> shelve for the optical table. </a></div></li>
+      <li class="news-item" data-item=""><time>20/09/2023</time><div class="news-text">The experimental room has been <a href="assets/img/gallery/img-15.JPG" target="_blank"> cleaned up </a>. It is now ready to receive the optical table!</div></li>
+      <li class="news-item" data-item=""><time>19/09/2023</time><div class="news-text">We just received our <a href="assets/img/gallery/img-14.JPG" target="_blank"> single photon avalanche photodiode ! </a></div></li>
+      <li class="news-item" data-item=""><time>01/09/2023</time><div class="news-text">Fabian Cadiz has been promoted to professor.</div></li>
+      <li class="news-item" data-item=""><time>13/07/2023</time><div class="news-text">The future <a href="assets/img/gallery/piece1.JPG" target="_blank"> experimental room </a> is being prepared!</div></li>
+      <li class="news-item" data-item=""><time>04/07/2023</time><div class="news-text">The OneSPIN website is now online!</div></li>
+        </ol>
+      </div>
+    </section>
 
+    <section id="team" class="sec" data-nav="">
+      <div class="wrap">
+        <h2>Team</h2>
+        <p class="intro">The OneSPIN project will be guided by the P.I. with the support of the 2D materials activity of PMC.elow is a list of people directly involved in this topic.</p>
+        <div class="team-grid">
+        <div class="team-group">
+          <h3>Permanent staff</h3>
+          <ul class="people" data-list="people">
+          <li data-item=""><img class="avatar" src="assets/img/team/fabian-cadiz.jpg" alt=""><a class="name" href="https://pmc.polytechnique.fr/spip.php?article763" target="_blank">Fabian CADIZ</a><span class="role">Professor at Ecole polytechnique</span></li>
+          <li data-item=""><img class="avatar" src="assets/img/team/fausto-sirotti.jpg" alt=""><a class="name" href="https://pmc.polytechnique.fr/spip.php?article661" target="_blank">Fausto SIROTTI</a><span class="role">Director of research at CNRS</span></li>
+          <li data-item=""><img class="avatar" src="assets/img/gallery/img-64.png" alt=""><a class="name" href="https://pmc.polytechnique.fr/spip.php?article1263" target="_blank">Natalia ALYABYEVA</a><span class="role">CNRS research engineer</span></li>
+          <li data-item=""><img class="avatar" src="assets/img/gallery/img-65.jpg" alt=""><a class="name" href="https://pmc.polytechnique.fr/spip.php?article1422&amp;lang=en" target="_blank">Leonard SCHUE</a><span class="role">Research Engineer at Ecole polytechnique</span></li>
+          <li data-item=""><span class="avatar">AR</span><a class="name" href="https://pmc.polytechnique.fr/spip.php?article62" target="_blank">Alistair ROWE</a><span class="role">CNRS researcher</span></li>
+          </ul>
+        </div>
+        <div class="team-group">
+          <h3>Ph.D. students and postdocs</h3>
+          <ul class="people" data-list="people">
+          <li data-item=""><span class="avatar">MP</span><span class="name">Michele PERLANGELI</span><span class="role">Post-doc financed by OneSPIN</span></li>
+          
+          <li data-item=""><span class="avatar">BN</span><span class="name">Bara NIANG</span><span class="role">Ph.D. student financed by Quantum-Saclay</span></li>
+          
+<li data-item=""><span class="avatar">+</span><span class="name">Giulia GIOVANELLI</span><span class="role">Visiting Ph.D. student from University of Modena</span></li></ul>
+        </div>
+        <div class="team-group">
+          <h3>Technical support</h3>
+          <ul class="people" data-list="people">
+          <li data-item=""><img class="avatar" src="assets/img/team/thierry-pepin-donat.jpg" alt=""><a class="name" href="https://pmc.polytechnique.fr/spip.php?article1511&amp;lang=en" target="_blank">Thierry PEPIN-DONAT</a><span class="role">Mechanical conception</span></li>
+          <li data-item=""><span class="avatar">DL</span><a class="name" href="https://pmc.polytechnique.fr/spip.php?article453" target="_blank">Didier LENOIR</a><span class="role">Electrical conception and wiring</span></li>
+          </ul>
+        </div>
+        <div class="team-group">
+          <h3>Former members</h3>
+          <ul class="people" data-list="people">
+          <li data-item=""><img class="avatar" src="assets/img/team/antoine-borel.jpg" alt=""><a class="name" href="https://pmc.polytechnique.fr/spip.php?article1592" target="_blank">Antoine BOREL</a><span class="role">Post-doc financed by OneSPIN 2025-2026<br>Maitre de conférences, Sorbonne Université</span></li>
+          <li data-item=""><img class="avatar" src="assets/img/gallery/img-63.jpg" alt=""><span class="name">Gyeongjun LEE</span><span class="role">Ph.D 2023-2026</span></li><li data-item=""><img class="avatar" src="assets/files/Sangjun_Park.jfif" alt=""><span class="name">Sangjun PARK</span><span class="role">Ph.D 2019-2022, researcher at imec</span></li>
+          <li data-item=""><span class="avatar">IA</span><span class="name">Irene ARMESTO MENDEZ</span><span class="role">Bachelor thesis 2026 financed by OneSPIN</span></li>
+          <li data-item=""><span class="avatar">MJ</span><span class="name">Magdalena JANKOWSKA</span><span class="role">Bachelor thesis 2024</span></li>
+          <li data-item=""><span class="avatar">MS</span><span class="name">Mahima SRIVASTAVA</span><span class="role">Bachelor thesis 2023</span></li>
+          <li data-item=""><span class="avatar">RC</span><span class="name">Ralph CATHCART</span><span class="role">Master student ICFP 2026</span></li>
+          
+</ul>
+        </div>
+        </div>
+        <figure class="wide">
+          
+          
+        </figure>
+      </div>
+    </section>
 
-
-    <!-- Footer Section Start -->
-    <footer class="footer-area section-padding">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-12">
-           <div class="footer-text text-center wow fadeInDown" data-wow-delay="0.3s">
-              <ul class="social-icon">
-                <li>
-                  <a href="https://orcid.org/0000-0002-4773-8147" target="_blank"><img src="assets/img/orcid2.png"></i></a>
-                </li>
-                <li>
-                  <a class="instagram" href="https://www.linkedin.com/in/fabi%C3%A1n-c%C3%A1diz-138a474b/" target="_blank""><i class="icon-social-linkedin"></i></a>
-                </li>
-                <li>
-                  <a class="instagram" href="https://scholar.google.com/citations?hl=en&user=MofWWDMAAAAJ" target="_blank"><i class="icon-social-google"></i></a>
-                </li>
-              </ul>
-              <p>Fabian Cadiz, Professor</p>
-<p style="text-align:justify">
-Funded by the European Union (ERC, OneSPIN, 101075855). Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Council Executive Agency. Neither the European Union nor the granting authority can be held responsible for them.
-</p>
-
-  <p>Copyright © 2018 UIdeck All Right Reserved</p>
-            </div>
+    <section id="equipment" class="sec sec-mist is-centered" data-nav="">
+      <div class="wrap">
+        <h2>Equipment</h2>
+        <div class="prose">
+          <p style="text-align: justify; width: 120.3%; max-width: none; margin-left: auto; margin-right: auto;" data-free="" data-w="">In 2017, Fabian brought a new research activity to École Polytechnique: the study of the optical properties of excitons in 2D semiconductors such as MoS₂ and WS₂. Soon after joining the PMC lab, Fabian set up a system to mechanically exfoliate van der Waals crystals and deterministically transfer single layers onto any kind of substrate in a well-controlled atmosphere. To obtain high-quality samples, 2D layers are encapsulated with very thin hexagonal boron nitride flakes. These materials have been studied by our team using a hyperspectral microscopy experiment that works with polarized light at low temperatures. By exploiting the optical selection rules, this experiment allows us to explore charge, spin, and valley dynamics in a variety of semiconductors at the micron scale.</p>
+          <p style="text-align: justify; width: 121.1%; max-width: none;" data-free="">In the OneSPIN project, we aim to downscale these studies to single spins. We plan to integrate a scanning tunneling luminescence microscope inside an optical cryostat equipped with superconducting magnets. The goal is to simultaneously probe the atomic environment of defects and their optical and spin properties. Here is a list of the equipment relevant to this project.</p>
+        </div>
+        <figure class="wide">
+          <img src="assets/img/web/img-38.jpg" alt="Scanning tunneling luminescence microscope" loading="lazy">
+          <figcaption>Our custom-made scanning tunneling luminescence microscope. Photographer: Jérémy Barande.</figcaption>
+        </figure>
+        <div class="eq-group">
+          <h3>Sample fabrication</h3>
+          <div class="gallery" data-list="gallery">
+            <figure data-item="" style="font-size: 0.9em;"><img src="assets/img/web/sample-1.jpg" alt="" loading="lazy"><figcaption style="text-align: justify;">2D samples are obtained via mechanical exfoliation (i.e. the "scotch tape method"). Deterministic transfer of 2D flakes onto a desired transfer is mediated by the use of PDMS stamps under an optical microscope. We have currently two such transfer systems: one is home-built whereas the other is a modified version of hqgraphene's manual transfer system.</figcaption></figure>
+            <figure data-item="" style="font-size: 0.9em;"><video src="assets/img/gallery/samplevid1.mp4" controls="" preload="metadata"></video><figcaption style="text-align: justify;">The image on the left is the reflection of a broad light source off the substrate's surface, and shows the presence of several TMD flakes of varying thicknesses. The image on the right is obtained after putting a longpass filter in front of the second camera, so that only the photoluminescence is recorded. In this way, monolayers are inmediately identified as they are much brighter in luminescence than bi (or more) layers.</figcaption></figure>
+            <figure data-item="" style="font-size: 0.9em;"><img src="assets/img/web/sample-3.jpg" alt="" loading="lazy"><figcaption style="text-align: justify;">Our first version of the trasfer system lies inside a glovebox filled with nitrogen gas. The oxygen levels are kept below 1 ppm, and water levels typically below 5 ppm. This station was installed in October 2020.</figcaption></figure>
+            
+            <figure data-item="" style="font-size: 0.9em;"><img src="assets/img/web/sample-5.jpg" alt="" loading="lazy"><figcaption style="text-align: justify;">Our second transfer system is installed below a laminar flow, preventing dust from contaminating the working space. The microscope is a modified version of hqgraphene's manual transfer system, allowing for simultaneous visualization of the sample's surface and of the photoluminescence.</figcaption></figure>
+          </div>
+        </div>
+        <div class="eq-group">
+          <h3>Lasers</h3>
+          <div class="gallery" data-list="gallery">
+            <figure data-item=""><img src="assets/img/web/lasers-1.jpg" alt="" loading="lazy"><figcaption>Tunable cw dye laser, 570 nm - 620 nm</figcaption></figure>
+            <figure data-item=""><img src="assets/img/web/lasers-2.jpg" alt="" loading="lazy"><figcaption>Tunable cw dye laser, 570 nm - 620 nm</figcaption></figure>
+            <figure data-item=""><img src="assets/img/web/img-28.jpg" alt="" loading="lazy"><figcaption>Cw laser diode, 514.5 nm. Fibered and temperature controlled.</figcaption></figure>
+            <figure data-item=""><video src="assets/img/gallery/Wavelengthscan.mp4" controls="" preload="metadata"></video><figcaption>Tunable NKT Supercontinuum laser, 400 nm - 1100 nm</figcaption></figure>
+          </div>
+        </div>
+        <div class="eq-group">
+          <h3>Photoluminescence</h3>
+          <div class="gallery" data-list="gallery">
+            <figure data-item=""><img src="assets/img/web/img-25.jpg" alt="" loading="lazy"><figcaption style="text-align: justify;">Sample holder mounted on a X-Y-Z piezo-stack with a vacuum-compatible microscope objective.</figcaption></figure><figure data-item=""><img src="assets/img/web/img-24.jpg" alt="" loading="lazy"><figcaption style="text-align: justify;">Closed-circuit helium optical cryostat. T=3 K - 300 K.</figcaption></figure>
+            <figure data-item=""><img src="assets/img/web/img-40.jpg" alt="" loading="lazy"><figcaption style="text-align: justify;">Optical cryostat in closed configuration.</figcaption></figure>
+            
+          </div>
+        </div>
+        <div class="eq-group">
+          <h3>Scanning tunneling luminescence</h3>
+          <div class="gallery" data-list="gallery">
+            <figure data-item=""><img src="assets/img/web/img-41.jpg" alt="" loading="lazy"><figcaption>Custom-made scanning tunneling luminescence microscope.</figcaption></figure>
+            <figure data-item=""><img src="assets/img/web/img-39.jpg" alt="" loading="lazy"><figcaption>Custom-made scanning tunneling luminescence microscope.</figcaption></figure>
           </div>
         </div>
       </div>
-    </footer>
-    <!-- Footer Section End -->
+    </section>
 
-    <!-- Go to Top Link -->
-    <a href="#" class="back-to-top">
-    	<i class="icon-arrow-up"></i>
-    </a>
+    <section id="publications" class="sec" data-nav="">
+      <div class="wrap">
+        <h2>Publications</h2>
+        <p class="intro">Selected publications. The full list is on <a href="https://scholar.google.fr/citations?hl=fr&amp;user=MofWWDMAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank">Google Scholar</a>.</p>
+        <ol class="pubs" data-list="pubs"><li data-item=""><a class="pub-title" href="https://arxiv.org/abs/2610.35214" target="_blank">Optical Thermometry in Monolayer WS2: Raman and Photoluminescence Spectroscopy from 5 K to 1273 K</a><span class="pub-venue">Preprint on arXiV</span></li>
 
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="assets/js/jquery-min.js"></script>
-    <script src="assets/js/popper.min.js"></script>
-    <script src="assets/js/bootstrap.min.js"></script>
-    <script src="assets/js/jquery.mixitup.js"></script>
-    <script src="assets/js/jquery.counterup.min.js"></script>
-    <script src="assets/js/waypoints.min.js"></script>
-    <script src="assets/js/wow.js"></script>
-    <script src="assets/js/jquery.nav.js"></script>
-    <script src="assets/js/jquery.easing.min.js"></script>  
-    <script src="assets/js/nivo-lightbox.js"></script>
-    <script src="assets/js/jquery.slicknav.js"></script>
-    <script src="assets/js/main.js"></script>
+          <li data-item=""><a class="pub-title" href="https://iopscience.iop.org/article/10.1088/2053-1583/ae571d" target="_blank">High-temperature activation of single-photon emitters in monolayer WS2</a><span class="pub-venue">2D materials, 2026</span></li>
+          <li data-item=""><a class="pub-title" href="https://www.nature.com/articles/s42005-022-00850-1" target="_blank">Efficient valley polarization of charged excitons and resident carriers in Molybdenum disulfide monolayers by optical pumping</a><span class="pub-venue">Communications Physics, 2022</span></li>
+          <li data-item=""><a class="pub-title" href="https://www.nature.com/articles/s41467-021-25747-5" target="_blank">Spin/valley pumping of resident electrons in WSe2 and WS2 monolayers</a><span class="pub-venue">Nature communications, 2021</span></li>
+          <li data-item=""><a class="pub-title" href="https://journals.aps.org/prx/abstract/10.1103/PhysRevX.7.021026" target="_blank">Excitonic Linewidth Approaching the Homogeneous Limit in MoS2-Based van der Waals Heterostructures</a><span class="pub-venue">Physical Review X, 2017</span></li>
+        </ol>
+      </div>
+    </section>
 
-  <script>
-document.addEventListener("DOMContentLoaded", function () {
-  const images = [
-    "assets/img/gallery/img-54.jpg",
-    "assets/img/gallery/img-38.jpg",
-    "assets/img/gallery/img-41.jpg",
-    "assets/img/gallery/img-39.jpg"
-  ];
+    <section id="contact" class="sec sec-ink" data-nav="">
+      <div class="wrap contact">
+        <h2>Contact</h2>
+        <dl class="contact-list">
+          <dt>Address</dt><dd>Laboratoire PMC, École polytechnique, 91120 Palaiseau, France</dd>
+          <dt>Email</dt><dd><a href="mailto:fabian.cadiz@polytechnique.edu">fabian.cadiz@polytechnique.edu</a></dd>
+          <dt>Phone</dt><dd>+33 1 69 33 47 66</dd>
+          <dt>Profiles</dt><dd><a href="https://orcid.org/0000-0002-4773-8147" target="_blank">ORCID</a>, <a href="https://www.linkedin.com/in/fabi%C3%A1n-c%C3%A1diz-138a474b/" target="_blank">LinkedIn</a>, <a href="https://scholar.google.com/citations?hl=en&amp;user=MofWWDMAAAAJ" target="_blank">Google Scholar</a></dd>
+        </dl>
+      </div>
+    </section>
 
-  const bg1 = document.querySelector(".hero-bg-1");
-  const bg2 = document.querySelector(".hero-bg-2");
+  </main>
 
-  let current = 0;
-  let showingFirst = true;
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <img src="assets/img/ERC2.png" alt="Funded by the European Union, European Research Council">
+      <div>
+        <p>Fabian Cadiz, Professor</p>
+        <p class="small">Funded by the European Union (ERC, OneSPIN, 101075855). Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Council Executive Agency. Neither the European Union nor the granting authority can be held responsible for them.</p>
+      </div>
+    </div>
+  </footer>
 
-  function changeHeroImage() {
-    const next = (current + 1) % images.length;
-
-    if (showingFirst) {
-      bg2.style.backgroundImage = "url('" + images[next] + "')";
-      bg2.style.opacity = "1";
-      bg1.style.opacity = "0";
-    } else {
-      bg1.style.backgroundImage = "url('" + images[next] + "')";
-      bg1.style.opacity = "1";
-      bg2.style.opacity = "0";
-    }
-
-    showingFirst = !showingFirst;
-    current = next;
-  }
-
-  setInterval(changeHeroImage, 10000);
-});
-</script>
+  <script src="assets/site/site.js"></script>
 
 
-  </body>
-</html>
+
+
+
+
+
+
+
+
+
+
+
+</body></html>
